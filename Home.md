@@ -11,9 +11,9 @@ muggles项目由yeoman + flight generator 插件生成。
 
 测试用Mocha + SinonJS。生成的项目中有部分Jasmine测试，请忽略。
 
-- mongoDB相关
-- expressJS相关
-- flightJS相关
+- [mongoDB相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mongoDB)
+- [expressJS相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/expressJS)
+- [flightJS相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/flightJS)
 
 ## 需求
 ******
