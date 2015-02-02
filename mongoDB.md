@@ -1,0 +1,1 @@
+王西明：[mongoDB helloworld](http://wangximing.github.io/2015/02/02/mongoDB-hello-world/)
