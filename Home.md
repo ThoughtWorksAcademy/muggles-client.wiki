@@ -16,6 +16,7 @@ muggles项目由yeoman + flight generator 插件生成。
 - [flight相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/flight)
 - [mocha测试相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mocha)
 
-## 需求
+## 项目习惯
+1. 每次编写新的模块/功能 要新建一个分支
 ******
 
