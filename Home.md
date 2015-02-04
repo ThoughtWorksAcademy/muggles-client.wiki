@@ -24,9 +24,7 @@ HTTP | 请求 | URL | 动作 |	目的
 -----|----|------|-------|-------
 GET|	/users|	index|	显示所用用户的页面
 GET|	/users/1|	show|	显示 ID 为 1 的用户页面
-
 GET|	/users/new|	new|	创建新用户的页面
-
 POST|	/users|	create|	创建新用户
 GET|	/users/1/| edit| 编辑 ID 为 1 的用户页面
 PATCH|	/users/1|	update| 更新 ID 为 1 的用户
