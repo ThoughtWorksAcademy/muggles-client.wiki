@@ -19,7 +19,8 @@ muggles项目由yeoman + flight generator 插件生成。
 ## 项目习惯
 1. 每次编写新的模块/功能 要新建一个分支
 2. RESTful API 标准实例（以user为例，参看rails的风格）
-HTTP |请求|	URL|	动作|	目的
+
+HTTP | 请求 | URL | 动作 |	目的
 -----|----|------|-------|-------
 GET|	/users|	index|	显示所用用户的页面
 -----|----|------|-------|-------
