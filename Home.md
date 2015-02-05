@@ -19,7 +19,7 @@ muggles-server 是copy之前的letusgo-server。
 - [mocha测试相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mocha)
 - [muggles-server生成资料](https://github.com/ThoughtWorksAcademy/muggles/wiki/mugglesServerCreat)
 - [Git使用](https://github.com/ThoughtWorksAcademy/muggles/wiki/gitUse)
-
+- [登录使用passport（server端）]（http://passportjs.org/guide/）
 ## 项目习惯
 1. 每次编写新的模块/功能 要新建一个分支。
 2. RESTful API 标准实例（以user为例，参看rails的风格）
