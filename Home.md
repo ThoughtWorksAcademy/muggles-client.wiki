@@ -1,5 +1,7 @@
 # muggles项目文档
-muggles项目由yeoman + flight generator 插件生成。
+muggles-client 项目由yeoman + flight generator 插件生成。
+
+muggles-server 是copy之前的letusgo-server。
 
 ## 技术栈
 最后最后决定的技术栈为mongoDB + Express + (Jquery + JStempleate) + flight。
@@ -15,9 +17,11 @@ muggles项目由yeoman + flight generator 插件生成。
 - [express相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/Express)
 - [flight相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/flight)
 - [mocha测试相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mocha)
+- [muggles-server生成资料](https://github.com/ThoughtWorksAcademy/muggles/wiki/mugglesServerCreat)
+- [Git使用](https://github.com/ThoughtWorksAcademy/muggles/wiki/gitUse)
 
 ## 项目习惯
-1. 每次编写新的模块/功能 要新建一个分支
+1. 每次编写新的模块/功能 要新建一个分支。
 2. RESTful API 标准实例（以user为例，参看rails的风格）
 
 HTTP | 请求URL | 动作 |	目的
