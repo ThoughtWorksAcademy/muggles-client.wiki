@@ -16,6 +16,7 @@ muggles-server 是copy之前的letusgo-server。
 - [mongoDB相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mongoDB)
 - [express相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/Express)
 - [flight相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/flight)
+- [flight 模板规则](http://mustache.github.io/mustache.5.html)
 - [mocha测试相关](https://github.com/ThoughtWorksAcademy/muggles/wiki/mocha)
 - [muggles-server生成资料](https://github.com/ThoughtWorksAcademy/muggles/wiki/mugglesServerCreat)
 - [Git使用](https://github.com/ThoughtWorksAcademy/muggles/wiki/gitUse)
@@ -35,4 +36,3 @@ POST|	/users|	create|	创建新用户
 GET|	/users/1/| edit| 编辑 ID 为 1 的用户页面
 PATCH|	/users/1|	update| 更新 ID 为 1 的用户
 DELETE|	/users/1|	destroy|	删除 ID 为 1 的用户
-
